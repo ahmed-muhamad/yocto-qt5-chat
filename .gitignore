@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# Editors and IDEs
+.idea/
+*.iml
+.vscode/
+.claude/
+CLAUDE.md
+.cursor/
+.cursorrules
+.aider*
+.continue/
+.github/copilot-*
+.windsurfrules
+
+# Logs
+*.log
+
+# Build output
+bin/
+out/
+target/
+build/
+dist/
+
+# Yocto / BitBake build artifacts
+tmp/
+tmp-glibc/
+sstate-cache/
+downloads/
+cache/
+buildhistory/
+bitbake-cookerdaemon.log
+*.ext4
+*.wic
+*.rootfs.*
